@@ -1,0 +1,17 @@
+# Ignore the large dataset and Jupyter Notebook checkpoint files
+*.csv
+.ipynb_checkpoints/
+__pycache__/
+
+# Ignore environment files
+venv/
+env/
+*venv/
+fraud_env/
+
+anaconda3/
+venv/
+__pycache__/
+*.pyc
+*.joblib
+.ipynb_checkpoints/
